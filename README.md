@@ -236,3 +236,8 @@ This affected-month recalculation avoids double counting when the same monthly c
 the job run status on data bricks 
 
 <img width="1436" height="786" alt="Screenshot 2026-12-13 at 1 27 57 PM" src="https://github.com/user-attachments/assets/80f627fa-d545-4268-a0a4-e5da2511356d" />
+
+S3 bucket in AWS enviroment
+
+<img width="1437" height="751" alt="Screenshot 2026-12-13 at 1 36 04 PM" src="https://github.com/user-attachments/assets/b1d486cf-13c8-4329-bb5a-60f4f4364484" />
+
