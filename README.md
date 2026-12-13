@@ -230,3 +230,7 @@ This affected-month recalculation avoids double counting when the same monthly c
 - An empty landing directory makes the incremental notebook finish with a skip message, not an error.
 - Successful order processing leaves no consumed CSVs in `landing/`; they are moved to `processed/`.
 - Both bronze and silver order staging tables are dropped after a successful incremental run.
+
+- <img width="1236" height="751" alt="Screenshot 2026-12-13 at 1 23 58 PM" src="https://github.com/user-attachments/assets/33f9c877-7c5b-48a5-829d-8f2deb3325b4" />
+
+the job run status on data bricks 
