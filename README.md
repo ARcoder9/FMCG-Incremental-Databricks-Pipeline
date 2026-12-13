@@ -234,5 +234,3 @@ This affected-month recalculation avoids double counting when the same monthly c
 - <img width="1236" height="751" alt="Screenshot 2026-12-13 at 1 23 58 PM" src="https://github.com/user-attachments/assets/33f9c877-7c5b-48a5-829d-8f2deb3325b4" />
 
 the job run status on data bricks 
-
-<img width="1436" height="786" alt="Screenshot 2026-12-13 at 1 27 57 PM" src="https://github.com/user-attachments/assets/808cd29f-15f4-4fc2-8a1d-d0bf97ce5ae5" />
