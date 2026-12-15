@@ -241,3 +241,8 @@ S3 bucket in AWS enviroment
 
 <img width="1437" height="751" alt="Screenshot 2026-12-13 at 1 36 04 PM" src="https://github.com/user-attachments/assets/b1d486cf-13c8-4329-bb5a-60f4f4364484" />
 
+Dashboard
+
+<img width="6000" height="6364" alt="FMCG Dashboard 2026-12-15 14_07_pages-to-jpg-0001" src="https://github.com/user-attachments/assets/1e6925a4-4b0d-4fa6-84ab-beb31873051b" />
+
+
